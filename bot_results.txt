@@ -1,0 +1,10 @@
+seed 1 idle: lost at wave 3, lives 0, sites 0, money 600, churned 23
+seed 1 bot : won at wave 15, lives 21, sites 8, money 9607, churned 4
+seed 2 idle: lost at wave 3, lives 0, sites 0, money 600, churned 24
+seed 2 bot : won at wave 15, lives 6, sites 8, money 9071, churned 11
+seed 3 idle: lost at wave 3, lives 0, sites 0, money 600, churned 23
+seed 3 bot : won at wave 15, lives 16, sites 8, money 9312, churned 5
+seed 4 idle: lost at wave 3, lives 0, sites 0, money 600, churned 23
+seed 4 bot : lost at wave 13, lives 0, sites 6, money 6751, churned 13
+seed 5 idle: lost at wave 3, lives 0, sites 0, money 600, churned 24
+seed 5 bot : won at wave 15, lives 16, sites 6, money 8745, churned 5

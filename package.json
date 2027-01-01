@@ -1,0 +1,1 @@
+{ "name": "signal-siege", "version": "0.1.0", "description": "Tower defense where the towers are 5G base stations", "scripts": { "test": "node --test", "bot": "node bot.js" }, "license": "MIT" }
